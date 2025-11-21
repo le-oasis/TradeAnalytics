@@ -1,4 +1,4 @@
-# VALR Data Analyst Assessment - Mahmud
+# Data Analyst Assessment - Mahmud
 
 - **Contact:** oyinn@outlook.com
 - **Submission Date:** November 17, 2024
